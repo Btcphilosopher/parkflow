@@ -1,0 +1,6 @@
+{
+  "name": "ParkFlow",
+  "description": "Smart Parking & EV Charging Platform featuring discovery maps, reservations, charging simulations, loyalty rewards, and business dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
